@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Localized comic page",
+  "type": "object",
+  "required": ["page", "image", "size", "blocks"],
+  "properties": {
+    "page": {"type": "string", "pattern": "^b0[1-5]-"},
+    "image": {"type": "string"},
+    "size": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {"type": "integer", "minimum": 1}
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "zh", "rect", "wipe"],
+        "properties": {
+          "id": {"type": "string"},
+          "zh": {"type": "string", "minLength": 1},
+          "rect": {
+            "type": "array", "minItems": 4, "maxItems": 4,
+            "items": {"type": "integer", "minimum": 0}
+          },
+          "wipe": {
+            "type": "array",
+            "items": {
+              "type": "array", "minItems": 3,
+              "items": {
+                "type": "array", "minItems": 2, "maxItems": 2,
+                "items": {"type": "integer", "minimum": 0}
+              }
+            }
+          },
+          "ink": {"type": "string"},
+          "bg": {"type": "string"},
+          "angle": {"type": "number"},
+          "max_size": {"type": "integer", "minimum": 6, "maximum": 120},
+          "min_size": {"type": "integer", "minimum": 6, "maximum": 120},
+          "pad": {"type": "integer", "minimum": 0, "maximum": 40},
+          "wipe_pad": {"type": "integer", "minimum": 0, "maximum": 40},
+          "align": {"type": "string", "enum": ["left", "center", "right"]},
+          "stroke": {"type": "integer", "minimum": 0, "maximum": 10},
+          "stroke_color": {"type": "string"},
+          "line_gap": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    }
+  }
+}

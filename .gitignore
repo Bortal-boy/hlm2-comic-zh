@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_work/
+dist/
+*.tmp
+.venv/
