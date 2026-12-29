@@ -1,4 +1,4 @@
-﻿# Hotline Miami 2: Wrong Number Digital Comic — 简体中文汉化 Mod
+﻿# Hotline Miami 2: Wrong Number Digital Comic（迈阿密热线2：空号） — 简体中文汉化 Mod
 
 为 Steam 版《Hotline Miami 2: Wrong Number Digital Comic》（AppID 341190）的
 5 期数字漫画制作的简体中文汉化补丁：55 页正文逐页重绘（原文清除 + 中文嵌字），
